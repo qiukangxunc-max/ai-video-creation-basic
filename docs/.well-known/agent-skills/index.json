@@ -1,0 +1,12 @@
+{
+  "skills": [
+    {
+      "name": "ai-video-creation-basic",
+      "description": "AI short-video creation workflow, basic edition.",
+      "version": "1.0.0",
+      "source": "github:qiukangxunc-max/ai-video-creation-basic",
+      "path": "skills/ai-video-creation-basic",
+      "install": "npx skills add qiukangxunc-max/ai-video-creation-basic"
+    }
+  ]
+}

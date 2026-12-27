@@ -1,0 +1,23 @@
+{
+  "name": "ai-video-creation-basic",
+  "owner": {
+    "name": "qiukangxunc-max",
+    "url": "https://github.com/qiukangxunc-max"
+  },
+  "metadata": {
+    "description": "AI short-video creation workflow, basic edition.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-video-creation-basic",
+      "description": "AI short-video creation workflow, basic edition.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai-video-creation-basic"
+      ]
+    }
+  ]
+}
